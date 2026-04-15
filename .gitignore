@@ -1,0 +1,31 @@
+# Compiled files
+*.class
+
+# Maven build directory
+target/
+
+# Log files
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse (optional)
+.project
+.classpath
+.settings/
+
+# VS Code (optional)
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Selenium test reports
+test-output/
+surefire-reports/
+
+# WebDriver binaries (if stored locally)
+drivers/
